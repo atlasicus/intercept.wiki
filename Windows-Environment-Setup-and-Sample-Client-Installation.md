@@ -31,7 +31,7 @@ You may prefer to download a pre-compiled version of the library, which can be f
 
 ### Installation
 The Intercept library comes with two components:
-* The client libary: we use this to build our client extension
+* The client library: we use this to build our client extension
 * The host addon: This allows our code to be injected into the Arma 3.  This should be installed as an Arma 3 mod
 
 ### Creating the Visual Studio 2017 Project
@@ -50,7 +50,7 @@ At the bottom of the New Project window
 2. The Win32 Application Wizard will open
 3. Press Next to move to the Application Settings page
 4. Application Type: DLL
-	* Ensure only precompiled header is checked
+	* Ensure only pre-compiled header is checked
 5. Press Finish to close the Win32 Application Wizard and complete project creation
 
 
@@ -94,7 +94,7 @@ At the top of the screen, change Platform to "Win32"
 1. Ensure the General tab of the Linker category is still selected
 2. Click General
 3. Click the "Additional Library Directories" value
-4. Click the Dropdown button
+4. Click the dropdown button
 5. Click Edit
 
 The "Additional Library Directories" window will open
@@ -103,12 +103,12 @@ The "Additional Library Directories" window will open
 3. Locate your Intercept download
 4. Select the "\intercept\client\lib" folder as the line item value
   * Note: the fully qualified path to your intercept client lib folder should be visible in the top pane
-5. Press Ok
+5. Press OK
 
 At the top of the screen, change Platform to "x64"
 1. Ensure the General tab of the Linker category is still selected
 2. Click the "Additional Library Directories" value
-3. Click the Dropdown button
+3. Click the dropdown button
 4. Click Edit
 
 The "Additional Library Directories" window will open
@@ -117,13 +117,13 @@ The "Additional Library Directories" window will open
 3. Locate your Intercept download
 4. Select the "\intercept\client\lib64" folder as the line item value
   * Note: the fully qualified path to your intercept client lib64 folder should be visible in the top pane
-5. Press Ok
+5. Press OK
 6. Collapse the Linker category in the left pane
 
 Ensure the Platform is still set as "x64"
 1. Click General under Configuration Properties
 2. Click the "Target Name" value
-3. Change the "Target Name" value from $(ProjectName) to $(ProjectName)_x64
+3. Change the "Target Name" value from "$(ProjectName)" to "$(ProjectName)_x64" with no quotation marks
 4. Press OK at the bottom right to accept the previous changes and close the Property Pages window
 
 The Intercept client environment in Visual Studio has been configured.  
